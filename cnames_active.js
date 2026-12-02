@@ -1020,6 +1020,7 @@ var cnames_active = {
   "ecstar": "ecstar-js.github.io/Ecstar",
   "ed2k": "sunnyli.github.io/ed2k.js",
   "edge-aura": "cname.vercel-dns.com", // noCF
+  "edukafa": "amzar-826206-ux.github.io/edukafa",
   "ef": "classicoldsong.github.io/ef.js.org",
   "effect-graphql": "egriff38.github.io/effect-graphql",
   "effectful": "awto.github.io/effectfuljs",
